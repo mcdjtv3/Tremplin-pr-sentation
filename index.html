@@ -1,0 +1,265 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tremplin pour le Career Services</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@400;600;700&family=Permanent+Marker&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout: the founders' scrapbook of the student invitation (grid paper, taped notes, marker), toned for a professional reader: one column, briefing order, clear cards. Committed light paper look. */
+:root{
+  --paper:#FBFAF6; --grid:#E4E8F3; --ink:#1B2440; --text:#1B2440; --pen:#3D63DD; --blue:#3D63DD; --mango:#FFB547; --hl:#FFD98F; --muted:#5A6380; --red:#D6453A; --green:#2E7D4F;
+  --tape:rgba(255,213,128,.75); --surface:#FFFFFF; --line:#E3E6EF; --tint:#E8EBF5;
+  --display:"Space Grotesk","Inter",system-ui,sans-serif; --body:"Inter",system-ui,-apple-system,sans-serif; --hand:"Caveat","Segoe Script",cursive; --marker:"Permanent Marker","Caveat",cursive;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{background:var(--paper);overflow-x:clip}
+body{margin:0;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:28px 28px;color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;-webkit-text-size-adjust:100%}
+.col{max-width:720px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+section{padding:44px 0 0;position:relative}
+p{margin:0 0 12px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:26px 0 0;gap:12px}
+.logo{font-family:var(--display);font-weight:700;font-size:26px;letter-spacing:-.5px}
+.stamp{font-family:var(--marker);color:var(--red);border:3px solid var(--red);border-radius:8px;padding:2px 12px;transform:rotate(5deg);font-size:15px;text-align:center;line-height:1.25}
+.hand{font-family:var(--hand);font-weight:700;color:var(--pen);font-size:28px;line-height:1.1;margin:0 0 10px;transform:rotate(-2deg);display:inline-block}
+.eyebrow{font-family:var(--marker);color:var(--red);font-size:19px;transform:rotate(-2deg);display:inline-block;margin:0 0 10px}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(34px,7.6vw,54px);line-height:1.07;letter-spacing:-1.3px;margin:0 0 16px;text-wrap:balance}
+h2{font-family:var(--display);font-weight:700;font-size:clamp(26px,5.6vw,36px);line-height:1.12;letter-spacing:-.6px;margin:0 0 14px;text-wrap:balance}
+mark{background:linear-gradient(transparent 55%,var(--hl) 55%);color:inherit;padding:0 .08em}
+.scrawl{position:relative;white-space:nowrap;color:var(--muted)}
+.scrawl svg{position:absolute;left:-3%;top:40%;width:106%;height:40%;overflow:visible}
+.scrawl path{stroke:var(--red);stroke-width:5;fill:none;stroke-linecap:round;stroke-dasharray:420;animation:strike 1s .6s ease-out backwards}
+@keyframes strike{from{stroke-dashoffset:420}}
+.lead{font-size:18.5px;max-width:620px}
+.aside{font-family:var(--hand);font-weight:700;font-size:23px;color:var(--pen);margin:8px 0 0;transform:rotate(-1.5deg);display:inline-block;line-height:1.15}
+.aside.red{color:var(--red)}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 22px;border-radius:16px;background:var(--ink);color:#fff;font-family:var(--display);font-weight:700;font-size:18px;text-decoration:none;box-shadow:5px 5px 0 var(--mango);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 var(--mango)}
+.btn.sec{background:#fff;color:var(--ink);border:2.5px solid var(--ink);box-shadow:5px 5px 0 var(--ink)}
+.btn:focus-visible,.win:focus-visible,a:focus-visible{outline:3px solid var(--pen);outline-offset:3px}
+.small{font-size:14px;color:var(--muted)}
+
+/* mockup window */
+.wwrap{position:relative;margin:46px 0 18px}
+.wnote{position:absolute;right:6px;top:-40px;font-family:var(--hand);font-weight:700;font-size:23px;color:var(--red);transform:rotate(3deg);pointer-events:none;z-index:2}
+.win{display:block;color:inherit;text-decoration:none;cursor:pointer;background:#fff;border:2.5px solid var(--ink);border-radius:16px;overflow:hidden;box-shadow:7px 7px 0 var(--ink);transform:rotate(-.6deg);transition:transform .2s,box-shadow .2s}
+.win:hover{transform:rotate(0) translate(-2px,-2px);box-shadow:9px 9px 0 var(--ink)}
+.wbar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:var(--tint);border-bottom:2px solid var(--ink)}
+.wbar i{width:10px;height:10px;border-radius:50%;background:#C9CEDC}
+.wbar i:nth-child(1){background:#FF7A6B}.wbar i:nth-child(2){background:var(--mango)}.wbar i:nth-child(3){background:#52B880}
+.wbar span{margin-left:10px;font-size:12px;color:var(--muted);background:#fff;border-radius:999px;padding:3px 12px}
+.wbody{display:flex;min-height:0}
+.side{flex:none;width:150px;padding:14px 10px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:4px;font-size:13.5px;background:var(--ink);color:#fff}
+.side b{font-family:var(--display);font-size:17px;margin:0 6px 8px}
+.side span{padding:7px 8px;border-radius:8px;color:rgba(255,255,255,.7);font-weight:600}
+.side .on{background:#fff;color:var(--ink)}
+.main{flex:1;min-width:0;padding:14px}
+.mhead{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;font-size:15px}
+.fake{font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;background:#FFF0D2;color:#7A4A06;border-radius:999px;padding:3px 9px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:10px}
+.kpis div{border:1px solid var(--line);border-radius:12px;padding:10px}
+.kpis strong{display:block;font-family:var(--display);font-size:22px;line-height:1}
+.kpis span{display:block;font-size:11.5px;color:var(--muted);margin-top:4px;line-height:1.3}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.panel{border:1px solid var(--line);border-radius:12px;padding:12px;font-size:13.5px}
+.ph{display:block;font-size:14px;margin-bottom:8px}
+.lvl{display:flex;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
+.lvl>span{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:12px;background:var(--tint);color:var(--blue)}
+.lvl.ok>span{background:var(--green);color:#fff}
+.lvl div{flex:1;min-width:0}.lvl b{display:block;font-size:13.5px}.lvl small{color:var(--muted);font-size:12px}
+.lvl em{font-style:normal;font-weight:800;font-size:12px;color:var(--green)}
+.lvl:not(.ok) em{color:var(--muted)}
+.unlock{margin-top:8px;font-size:12px;font-weight:700;color:#22409E;background:#E3EAFF;border-radius:8px;padding:6px 8px}
+.shared{display:inline-block;font-size:11px;font-weight:700;color:#1F5E3A;background:#DDF3E6;border-radius:999px;padding:2px 8px;margin-bottom:6px}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:5px 10px;font-size:13px}
+dt{color:var(--muted);font-weight:600}dd{margin:0}
+
+/* taped notes */
+.notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:26px}
+.note{background:#FFF6D8;padding:20px 16px 16px;position:relative;box-shadow:2px 4px 0 rgba(27,36,64,.12)}
+.note::before{content:"";position:absolute;top:-10px;left:50%;width:64px;height:20px;margin-left:-32px;background:var(--tape);transform:rotate(-3deg)}
+.notes .note:nth-child(4n+1){transform:rotate(-1.4deg)}
+.notes .note:nth-child(4n+2){transform:rotate(1.1deg);background:#E8EEFF}
+.notes .note:nth-child(4n+3){transform:rotate(.7deg);background:#FFE7E3}
+.notes .note:nth-child(4n){transform:rotate(-.8deg);background:#DDF3E6}
+.note h3{font-family:var(--display);font-size:19px;line-height:1.2;margin:0 0 6px}
+.note p{margin:0;font-size:15px}
+.note .pin{display:inline-block;font-family:var(--marker);font-size:14px;color:var(--red);margin-bottom:6px;transform:rotate(-2deg)}
+.note strong.num{display:block;font-family:var(--display);font-size:40px;line-height:1;letter-spacing:-1px}
+.note span.lbl{display:block;font-size:14px;font-weight:600;color:var(--muted);margin-top:6px}
+.note.big strong.num{color:var(--red);font-size:52px}
+
+.privacy{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}
+.privacy div{border:2.5px solid var(--ink);border-radius:16px;padding:14px 16px;font-size:15px;background:#fff}
+.privacy .yes{box-shadow:5px 5px 0 #52B880}.privacy .no{box-shadow:5px 5px 0 #FF7A6B}
+.privacy b{display:block;margin-bottom:4px;font-family:var(--display);font-size:17px}
+.privacy ul{margin:0;padding-left:18px}
+
+blockquote{margin:22px 0 0;background:#fff;padding:20px 18px 14px;position:relative;box-shadow:2px 4px 0 rgba(27,36,64,.12);font-size:17px;line-height:1.45}
+blockquote::before{content:"";position:absolute;top:-10px;left:28px;width:64px;height:20px;background:var(--tape);transform:rotate(-4deg)}
+blockquote:nth-of-type(1){transform:rotate(-.6deg)}blockquote:nth-of-type(2){transform:rotate(.5deg)}
+blockquote cite{display:block;font-style:normal;font-family:var(--hand);font-weight:700;font-size:21px;color:var(--pen);margin-top:6px}
+
+.card-ink{background:#fff;border:2.5px solid var(--ink);border-radius:20px;box-shadow:6px 6px 0 var(--ink);padding:22px 20px}
+.steps{list-style:none;margin:0 0 18px;padding:0;counter-reset:s;display:grid;gap:12px}
+.steps li{display:flex;gap:14px;align-items:flex-start}
+.steps li::before{counter-increment:s;content:counter(s);flex:none;width:32px;height:32px;border-radius:50%;background:var(--mango);color:var(--ink);font-family:var(--display);font-weight:700;display:grid;place-items:center;font-size:16px;margin-top:-2px;box-shadow:2px 2px 0 var(--ink)}
+.steps a{color:var(--pen);font-weight:700}
+.look{display:grid;gap:8px;margin:6px 0 16px}
+.look div{display:flex;gap:12px;align-items:baseline;font-size:15.5px}
+.look em{font-style:normal;flex:none;font-size:12px;font-weight:800;border-radius:999px;padding:3px 9px;background:#FFF0D2;color:#7A4A06}
+
+.free{background:var(--ink);color:#fff;border-radius:22px;padding:28px 24px;transform:rotate(-.8deg);box-shadow:6px 6px 0 var(--mango)}
+.free .big{font-family:var(--display);font-weight:700;font-size:clamp(28px,6.4vw,40px);line-height:1.08;letter-spacing:-.8px;color:var(--mango);margin:0 0 12px}
+.free p{color:#E3E7F4}
+.free .aside{color:var(--mango)}
+
+.letter{background:#fff;border:2.5px solid var(--ink);border-radius:6px;padding:24px 22px;transform:rotate(.8deg);box-shadow:6px 6px 0 var(--mango)}
+.letter p{margin:0 0 10px}
+.sign{font-family:var(--hand);font-weight:700;font-size:40px;line-height:1;color:var(--pen);margin:6px 0 4px}
+.letter .btn{margin-top:14px}
+footer{padding:36px 0 56px;text-align:center;color:var(--muted);font-size:14px}
+@media (max-width:640px){.side{display:none}.kpis{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}.notes,.privacy{grid-template-columns:1fr}.wnote{top:-38px;font-size:21px}.win{transform:rotate(-.3deg)}}
+@media (prefers-reduced-motion: reduce){.scrawl path{animation:none}.btn,.win{transition:none}}
+</style>
+</head>
+<body>
+<div class="col">
+  <div class="top"><span class="logo">tremplin</span><span class="stamp">BÊTA · CAREER SERVICES</span></div>
+
+  <section style="padding-top:40px">
+    <p class="hand">pour l'équipe du Career Services,</p>
+    <h1>Des étudiants qui arrivent en rendez-vous <span class="scrawl">sans méthode<svg viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M2 18 C 60 8, 120 26, 180 12 S 270 20, 298 10"/></svg></span> <mark>déjà préparés</mark>.</h1>
+    <p class="lead">Tremplin entraîne les étudiants à leur recherche de stage et d'alternance, quelques minutes par jour : du choix du métier aux premiers jours en entreprise. Les bases sont acquises dans l'app ; vos consultants se concentrent sur l'accompagnement individuel.</p>
+    <div class="hero-cta">
+      <a class="btn" href="https://testflight.apple.com/join/p9wHz7NK" target="_blank" rel="noopener">Essayer l'app</a>
+      <a class="btn sec" href="espace-ecole.html">Voir l'espace école</a>
+    </div>
+  </section>
+
+  <section id="ecole">
+    <p class="eyebrow">votre espace école</p>
+    <h2>Ce que verraient vos consultants</h2>
+    <p>Un site web pour l'école, sur ordinateur, séparé de l'app étudiante. Il n'existe pas encore : c'est précisément ce que nous souhaitons co-construire avec votre équipe. Voici une première maquette pour en parler.</p>
+    <div class="wwrap">
+      <span class="wnote">cliquez, tout est interactif ↓</span>
+      <a class="win" href="espace-ecole.html" aria-label="Maquette de l'espace école : ouvrir la version interactive">
+      <div class="wbar"><i></i><i></i><i></i><span>ecole.tremplin.fr</span></div>
+      <div class="wbody">
+        <nav class="side"><b>tremplin</b><span class="on">Tableau de bord</span><span>Rendez-vous</span><span>Paliers</span><span>Contenus</span><span>Impact</span></nav>
+        <div class="main">
+          <div class="mhead"><b>Promo 2027 · vue d'ensemble</b><span class="fake">Maquette · chiffres fictifs</span></div>
+          <div class="kpis">
+            <div><strong>312</strong><span>étudiants actifs ce mois-ci</span></div>
+            <div><strong>64 %</strong><span>ont validé le palier 1</span></div>
+            <div><strong>71 %</strong><span>ont un CV vérifié</span></div>
+            <div><strong>2,4</strong><span>candidatures par semaine, en moyenne</span></div>
+          </div>
+          <div class="two">
+            <div class="panel">
+              <b class="ph">Les paliers avant le rendez-vous</b>
+              <div class="lvl ok"><span>1</span><div><b>Mon CV</b><small>CV vérifié dans l'app</small></div><em>✓</em></div>
+              <div class="lvl ok"><span>2</span><div><b>Ma cible</b><small>Métier et secteur choisis</small></div><em>✓</em></div>
+              <div class="lvl"><span>3</span><div><b>Mes premières candidatures</b><small>3 envoyées et suivies</small></div><em>2/3</em></div>
+              <div class="unlock">Rendez-vous réservable au palier 3</div>
+            </div>
+            <div class="panel">
+              <b class="ph">Fiche de préparation · Léa M.</b>
+              <small class="shared">Partagée par l'étudiante</small>
+              <dl>
+                <dt>Vise</dt><dd>Contrôle de gestion, stage de 6 mois</dd>
+                <dt>Paliers</dt><dd>2 sur 3</dd>
+                <dt>À travailler</dt><dd>Questions de motivation, relances</dd>
+                <dt>Sa question</dt><dd>« Comment parler de ma césure en entretien ? »</dd>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </a>
+    </div>
+    <p class="small">Agenda du conseiller, fiches de préparation, tableau de bord de la promo, paliers, campagnes et ateliers : tout est cliquable, avec des données fictives. À ouvrir de préférence sur ordinateur.</p>
+
+    <div class="notes">
+      <div class="note"><span class="pin">l'idée retenue ensemble</span><h3>Des paliers avant le rendez-vous</h3><p>L'étudiant valide un premier niveau dans l'app avant de réserver. Vos consultants choisissent les paliers, par type de rendez-vous.</p></div>
+      <div class="note"><h3>Une fiche de préparation lisible en 2 minutes</h3><p>Ce que l'étudiant a choisi de partager, et la question qu'il veut aborder.</p></div>
+      <div class="note"><h3>Des recommandations après le rendez-vous</h3><p>Le consultant prescrit une leçon, un guide ou un jeu ; l'étudiant le retrouve dans l'app.</p></div>
+      <div class="note"><h3>Une mesure d'impact</h3><p>Des indicateurs construits sur les quatre niveaux de Kirkpatrick : réaction, apprentissage, comportement, résultats.</p></div>
+    </div>
+    <div class="privacy">
+      <div class="yes"><b>Ce que l'école verrait</b><ul><li>Des statistiques de promo anonymes, à partir de 10 étudiants</li><li>La progression d'un étudiant, seulement s'il choisit de la partager</li></ul></div>
+      <div class="no"><b>Ce qu'elle ne verrait jamais</b><ul><li>Le contenu des candidatures</li><li>Les noms d'entreprises, les notes, le CV</li></ul></div>
+    </div>
+    <p class="aside">les indicateurs, les paliers et la restitution : c'est vous qui les choisissez.</p>
+  </section>
+
+  <section>
+    <p class="eyebrow">la bêta, en vrai</p>
+    <h2>Ce que disent les premiers étudiants</h2>
+    <p>Depuis la mi-novembre, nous avons accompagné de nouveaux étudiants dans leur prise en main de la bêta, puis recueilli leurs retours.</p>
+    <div class="notes">
+      <div class="note big"><strong class="num">100 %</strong><span class="lbl">la recommanderaient à un ami qui cherche un stage</span></div>
+      <div class="note"><strong class="num">15</strong><span class="lbl">nouveaux étudiants accompagnés dans la prise en main</span></div>
+    </div>
+    <blockquote>« Un outil conçu pour structurer et faire avancer une recherche étape par étape, sans se disperser. »<cite>un étudiant en recherche de stage</cite></blockquote>
+    <blockquote>« L'app aide clairement, surtout aujourd'hui où c'est très difficile de trouver un stage ou une alternance sans trop de réseau. »<cite>une étudiante qui a déjà trouvé son alternance</cite></blockquote>
+    <p style="margin-top:22px">Un testeur nous suggère de ne pas tout ouvrir d'un coup, mais de débloquer les étapes petit à petit.</p>
+    <p class="aside red">→ c'est votre idée de paliers. on s'y met.</p>
+  </section>
+
+  <section>
+    <p class="eyebrow">dans l'app</p>
+    <h2>Ce que contient l'app</h2>
+    <div class="notes">
+      <div class="note"><strong class="num">57</strong><span class="lbl">leçons de 2 minutes : CV, LinkedIn, candidature, réseau, entretien</span></div>
+      <div class="note"><strong class="num">72</strong><span class="lbl">fiches métiers dans 14 familles, pour aider à choisir sa voie</span></div>
+      <div class="note"><strong class="num">612</strong><span class="lbl">questions dans des jeux courts, pour apprendre en s'entraînant</span></div>
+      <div class="note"><strong class="num">J+7</strong><span class="lbl">un suivi des candidatures, avec des relances prérédigées au bon moment</span></div>
+    </div>
+  </section>
+
+  <section id="essayer">
+    <div class="card-ink">
+      <h2>L'essayer en 10 minutes</h2>
+      <ol class="steps">
+        <li><span>Sur votre iPhone, ouvrez <a href="https://testflight.apple.com/join/p9wHz7NK" target="_blank" rel="noopener">le lien de la bêta</a>.</span></li>
+        <li><span>Apple vous propose d'abord d'installer l'app <b>TestFlight</b> : c'est elle qui installe les versions de test. Puis installez Tremplin.</span></li>
+        <li><span>L'app s'adresse aux étudiants : répondez aux premières questions <b>comme si vous en étiez un</b>.</span></li>
+      </ol>
+      <p style="font-weight:700;margin-bottom:6px">Ce que nous vous suggérons de regarder</p>
+      <div class="look">
+        <div><em>2 min</em><span>une leçon, jusqu'au modèle à copier</span></div>
+        <div><em>2 min</em><span>un jeu, par exemple « Vrai ou faux » sur les idées reçues du recrutement</span></div>
+        <div><em>3 min</em><span>le suivi : ajoutez une candidature fictive et regardez la relance proposée</span></div>
+        <div><em>3 min</em><span>le Playbook, les guides pas à pas</span></div>
+      </div>
+      <p class="small" style="margin:0">iPhone uniquement pour l'instant. N'hésitez pas à transmettre le lien aux consultants qui seraient curieux : leurs retours nous intéressent tout particulièrement.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="free">
+      <p class="big">Gratuit pour les étudiants. Toujours.</p>
+      <p>Le savoir pour décrocher un stage ne devrait jamais être payant. Tremplin ne fait pas payer les étudiants et n'en fera jamais une condition d'accès.</p>
+      <p class="aside">conçu par des étudiants, pour des étudiants.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="letter">
+      <p><b>La suite ?</b> Nous serions ravis d'en parler lors de notre point de début janvier, à la date qui vous convient, et d'y associer les consultants qui le souhaitent.</p>
+      <p>D'ici là, l'app est à vous.</p>
+      <div class="sign">Dorian &amp; Maxime</div>
+      <a class="btn" href="https://testflight.apple.com/join/p9wHz7NK" target="_blank" rel="noopener">Essayer l'app d'ici là</a>
+    </div>
+  </section>
+
+  <footer>Une question ? Il suffit de répondre au mail qui vous a transmis cette page.</footer>
+</div>
+</body>
+</html>
+
+</body></html>
